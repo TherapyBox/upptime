@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/therapy-box.co.uk.ico",
     "slug": "therapy-box-website",
     "status": "up",
-    "uptime": "90.19%",
+    "uptime": "90.20%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "92.18%",
     "uptimeMonth": "98.20%",
     "uptimeYear": "56.21%",
     "time": 405,
-    "timeDay": 413,
-    "timeWeek": 384,
-    "timeMonth": 360,
+    "timeDay": 248,
+    "timeWeek": 369,
+    "timeMonth": 359,
     "timeYear": 385,
     "dailyMinutesDown": {
       "2026-02-11": 22,
@@ -188,7 +188,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/therapy-box.com.ico",
     "slug": "therapy-box-files",
     "status": "down",
-    "uptime": "20.90%",
+    "uptime": "20.89%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -197,9 +197,10 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 517,
+    "timeYear": 518,
     "dailyMinutesDown": {
-      "2026-12-07": 341,
+      "2026-12-08": 561,
+      "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -562,8 +563,7 @@
       "2025-12-12": 1440,
       "2025-12-11": 1440,
       "2025-12-10": 1440,
-      "2025-12-09": 1440,
-      "2025-12-08": 1440
+      "2025-12-09": 1440
     }
   },
   {
@@ -577,11 +577,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1075,
-    "timeDay": 1650,
-    "timeWeek": 1562,
-    "timeMonth": 1389,
-    "timeYear": 1192,
+    "time": 1077,
+    "timeDay": 1549,
+    "timeWeek": 1561,
+    "timeMonth": 1400,
+    "timeYear": 1195,
     "dailyMinutesDown": {}
   },
   {
@@ -590,7 +590,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/frontend.staging.voca.therapy-box.co.uk.ico",
     "slug": "voca-quest-frontend-staging",
     "status": "down",
-    "uptime": "12.91%",
+    "uptime": "12.90%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -614,7 +614,6 @@
       "2025-12-11": 1440,
       "2025-12-10": 1440,
       "2025-12-09": 1440,
-      "2025-12-08": 1440,
       "2026-02-26": 1058,
       "2026-02-25": 1440,
       "2026-02-24": 1440,
@@ -739,7 +738,8 @@
       "2026-03-04": 1440,
       "2026-03-03": 1440,
       "2026-03-02": 1440,
-      "2026-12-07": 341,
+      "2026-12-08": 561,
+      "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -974,7 +974,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/srv.staging.voca.therapy-box.co.uk.ico",
     "slug": "voca-quest-server-staging",
     "status": "down",
-    "uptime": "12.60%",
+    "uptime": "12.59%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -985,7 +985,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-07": 341,
+      "2026-12-08": 561,
+      "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -1348,8 +1349,7 @@
       "2025-12-12": 1440,
       "2025-12-11": 1440,
       "2025-12-10": 1440,
-      "2025-12-09": 1440,
-      "2025-12-08": 1440
+      "2025-12-09": 1440
     }
   },
   {
@@ -1363,11 +1363,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.95%",
-    "time": 677,
-    "timeDay": 834,
-    "timeWeek": 792,
-    "timeMonth": 698,
-    "timeYear": 705,
+    "time": 678,
+    "timeDay": 919,
+    "timeWeek": 808,
+    "timeMonth": 708,
+    "timeYear": 706,
     "dailyMinutesDown": {
       "2026-04-28": 25,
       "2026-07-28": 248
@@ -1384,11 +1384,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.95%",
-    "time": 563,
-    "timeDay": 725,
-    "timeWeek": 655,
-    "timeMonth": 571,
-    "timeYear": 584,
+    "time": 564,
+    "timeDay": 762,
+    "timeWeek": 668,
+    "timeMonth": 580,
+    "timeYear": 585,
     "dailyMinutesDown": {
       "2026-04-28": 25,
       "2026-07-28": 243
@@ -1400,7 +1400,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/app.languageexplorerapp.co.uk.ico",
     "slug": "language-explorer-production",
     "status": "down",
-    "uptime": "23.81%",
+    "uptime": "23.79%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1411,7 +1411,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-07": 341,
+      "2026-12-08": 561,
+      "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -1774,8 +1775,7 @@
       "2025-12-12": 1440,
       "2025-12-11": 1440,
       "2025-12-10": 1440,
-      "2025-12-09": 1440,
-      "2025-12-08": 1440
+      "2025-12-09": 1440
     }
   },
   {
@@ -1784,16 +1784,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/therapy-box.co.uk.ico",
     "slug": "predictable-5-api",
     "status": "up",
-    "uptime": "57.66%",
+    "uptime": "57.69%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "89.76%",
     "uptimeMonth": "97.64%",
-    "uptimeYear": "26.24%",
+    "uptimeYear": "26.55%",
     "time": 317,
-    "timeDay": 479,
-    "timeWeek": 583,
-    "timeMonth": 377,
-    "timeYear": 300,
+    "timeDay": 215,
+    "timeWeek": 542,
+    "timeMonth": 376,
+    "timeYear": 301,
     "dailyMinutesDown": {
       "2026-09-01": 1081,
       "2026-08-31": 1440,
@@ -2062,7 +2062,6 @@
       "2025-12-11": 1440,
       "2025-12-10": 1440,
       "2025-12-09": 1440,
-      "2025-12-08": 1440,
       "2026-12-04": 307,
       "2026-12-05": 725
     }
@@ -2073,14 +2072,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/therapy-box.co.uk.ico",
     "slug": "chatable-5-api",
     "status": "up",
-    "uptime": "57.68%",
+    "uptime": "57.71%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "94.65%",
     "uptimeMonth": "98.77%",
-    "uptimeYear": "26.33%",
+    "uptimeYear": "26.65%",
     "time": 195,
-    "timeDay": 179,
-    "timeWeek": 230,
+    "timeDay": 161,
+    "timeWeek": 222,
     "timeMonth": 207,
     "timeYear": 241,
     "dailyMinutesDown": {
@@ -2351,7 +2350,6 @@
       "2025-12-11": 1440,
       "2025-12-10": 1440,
       "2025-12-09": 1440,
-      "2025-12-08": 1440,
       "2026-12-04": 297,
       "2026-12-05": 242
     }
@@ -2362,7 +2360,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/play.languageexplorer.app.ico",
     "slug": "dca-play-production",
     "status": "down",
-    "uptime": "13.07%",
+    "uptime": "13.06%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -2373,7 +2371,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-07": 341,
+      "2026-12-08": 561,
+      "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -2736,8 +2735,7 @@
       "2025-12-12": 1440,
       "2025-12-11": 1440,
       "2025-12-10": 1440,
-      "2025-12-09": 1440,
-      "2025-12-08": 1440
+      "2025-12-09": 1440
     }
   },
   {
@@ -2746,7 +2744,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/web-platform.prod.voca.therapy-box.co.uk.ico",
     "slug": "dca-webplatform-production",
     "status": "down",
-    "uptime": "10.86%",
+    "uptime": "10.85%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -2757,7 +2755,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-07": 341,
+      "2026-12-08": 561,
+      "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -3120,8 +3119,7 @@
       "2025-12-12": 1440,
       "2025-12-11": 1440,
       "2025-12-10": 1440,
-      "2025-12-09": 1440,
-      "2025-12-08": 1440
+      "2025-12-09": 1440
     }
   },
   {
@@ -3141,7 +3139,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-07": 341,
+      "2026-12-08": 561,
+      "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -3504,8 +3503,7 @@
       "2025-12-12": 1440,
       "2025-12-11": 1440,
       "2025-12-10": 1440,
-      "2025-12-09": 1440,
-      "2025-12-08": 1440
+      "2025-12-09": 1440
     }
   },
   {
@@ -3519,11 +3517,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 210,
-    "timeDay": 242,
-    "timeWeek": 263,
-    "timeMonth": 359,
-    "timeYear": 237,
+    "time": 211,
+    "timeDay": 219,
+    "timeWeek": 257,
+    "timeMonth": 358,
+    "timeYear": 238,
     "dailyMinutesDown": {}
   },
   {
@@ -3532,7 +3530,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/jira.internal.therapy-box.co.uk.ico",
     "slug": "jira",
     "status": "down",
-    "uptime": "15.63%",
+    "uptime": "15.62%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -3543,7 +3541,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-07": 341,
+      "2026-12-08": 561,
+      "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -3906,8 +3905,7 @@
       "2025-12-12": 1440,
       "2025-12-11": 1440,
       "2025-12-10": 1440,
-      "2025-12-09": 1440,
-      "2025-12-08": 1440
+      "2025-12-09": 1440
     }
   },
   {
@@ -3922,10 +3920,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 103,
-    "timeDay": 76,
-    "timeWeek": 104,
-    "timeMonth": 89,
-    "timeYear": 107,
+    "timeDay": 121,
+    "timeWeek": 106,
+    "timeMonth": 93,
+    "timeYear": 106,
     "dailyMinutesDown": {}
   },
   {
@@ -3934,7 +3932,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/stream-cms.internal.therapy-box.co.uk.ico",
     "slug": "stream-staging-cms",
     "status": "down",
-    "uptime": "13.18%",
+    "uptime": "13.17%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -3945,7 +3943,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-07": 341,
+      "2026-12-08": 561,
+      "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -4308,8 +4307,7 @@
       "2025-12-12": 1440,
       "2025-12-11": 1440,
       "2025-12-10": 1440,
-      "2025-12-09": 1440,
-      "2025-12-08": 1440
+      "2025-12-09": 1440
     }
   },
   {
@@ -4318,7 +4316,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/stream-api.internal.therapy-box.co.uk.ico",
     "slug": "stream-staging-api",
     "status": "down",
-    "uptime": "7.68%",
+    "uptime": "7.67%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -4329,7 +4327,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-07": 341,
+      "2026-12-08": 561,
+      "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -4692,8 +4691,7 @@
       "2025-12-12": 1440,
       "2025-12-11": 1440,
       "2025-12-10": 1440,
-      "2025-12-09": 1440,
-      "2025-12-08": 1440
+      "2025-12-09": 1440
     }
   }
 ]
